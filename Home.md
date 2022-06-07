@@ -28,7 +28,8 @@ This plugin won't work on theses Racktables versions :-(
 Under `Configuration > User interface`, you'll find 
  - `GRAPHVIS_DEFLT_LOGICAL_TAGFILTER` : The default tag ID to display on graphvis logical tab. Ie. "24" for tag id 24. If unset, no tag will be selected on page load
  - `GRAPHVIS_LOGICAL_TAGS_ROOT` : Only the children of this tag will be offered as tag filters for devices in Logical view. If unset all your tag tree will be offered
-- `GRAPHVIS_PHYSICAL_ROWSTOEXCLUDE` : Comma-separated list of row IDs to mark as hidden on physical tab load
+ - `GRAPHVIS_PHYSICAL_ROWSTOEXCLUDE` : Comma-separated list of row IDs to mark as hidden on physical tab load
+ - `GRAPHVIS_HIDE_CHILDREN_OBJECTS` : Boolean indicating if container's children must be hidden in logical topology. "yes" for TRUE, all other values are FALSE
 
 
 ## Screenshots
